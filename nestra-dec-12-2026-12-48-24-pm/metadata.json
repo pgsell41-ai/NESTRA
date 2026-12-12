@@ -1,0 +1,6 @@
+{
+  "name": "NESTRA",
+  "description": "Your World. Never Forgotten. Offline personal memory organizer for belongings, hierarchical spaces, documents with local OCR, QR box labels, reminders, and encrypted-free private local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

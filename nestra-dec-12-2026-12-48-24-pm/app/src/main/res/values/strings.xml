@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">NESTRA</string>
+    <string name="app_tagline">Your World. Never Forgotten.</string>
+    <string name="home_greeting">Your memory, always with you.</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_add">Add</string>
+    <string name="nav_spaces">Spaces</string>
+    <string name="nav_settings">Settings</string>
+    <string name="search_hint">Search items, rooms, documents…</string>
+    <string name="empty_vault_title">Your Memory Vault Awaits</string>
+    <string name="empty_vault_subtitle">Save your passport, headphones, keys, or documents with exact room and container locations — 100% offline.</string>
+    <string name="action_add_first_item">Add First Item</string>
+    <string name="action_scan_qr">Scan QR</string>
+    <string name="error_generic">Something went wrong. Please try again.</string>
+    <string name="error_camera_denied">Camera permission is needed to take photos or scan QR labels. You can still pick photos from your gallery.</string>
+    <string name="error_notification_denied">Notification permission was denied. Enable it in system settings to receive reminder alerts.</string>
+</resources>
